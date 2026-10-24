@@ -55,3 +55,24 @@ repo_root=/home/user/interviewstreet/hackerrank-orchestrate-october26
 worktree=main
 parent_agent=none
 
+## [2026-10-24T22:15:00Z] Persistence, first live Claude run, fixes from its evaluation
+
+User Prompt (verbatim, secrets redacted):
+(series of turns) owner/bindjerliu; bindjerliu/ghost-data-audit; "send me all of the files so i can push it to github myself"; PowerShell screenshots (git missing, shallow-history push error, an API key pasted without quotes -> [REDACTED]); "i added 5 dollars"; screenshots of the first live run; uploaded code/cache/llm_cache.json.
+
+Agent Response Summary:
+The session could not push to the user's new repo (GitHub App access), so the full repository was handed over as a zip and the user pushed it after installing git and re-initialising the shallow history. The user was told to revoke the exposed token and to use an API key from the console. The first live run (25 Claude calls) scored worse on the samples (step F1 88.3%): the intent prompt treated deletion follow-ups ("verify/audit my deletion") as non-deletion, and vision surfaced records from the same person's earlier request. Fixed the prompt, added an earlier-request ownership rule, made the LLM client degrade to offline fallbacks on account errors; with the user's cached vision answers the sample set now scores 100% status accuracy, 97.7% step F1, 81.3% exact sequences, 0 contract violations.
+
+Actions:
+* Sent ghost-data-audit-full.zip, llm.py, code-update.zip to the user
+* Edited code/agent/llm.py, code/agent/auditor.py, code/prompts/intent_classifier.md, code/evaluation/history.py
+* Ran python3 code/evaluation/main.py --offline with the user's llm_cache.json
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/interviewstreet/hackerrank-orchestrate-october26
+worktree=main
+parent_agent=none
+

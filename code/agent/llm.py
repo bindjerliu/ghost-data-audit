@@ -81,15 +81,30 @@ class LLM:
         )
         t0 = time.time()
         try:
-            # Server-side refusal fallback keeps a policy false-positive from dropping a case.
-            resp = self.client.beta.messages.create(betas=["server-side-fallback-2026-07-01"],
-                                                    fallbacks="default", **params)
-        except anthropic.BadRequestError:
-            resp = self.client.messages.create(**params)
+            try:
+                # Server-side refusal fallback keeps a policy false-positive from dropping a case.
+                resp = self.client.beta.messages.create(betas=["server-side-fallback-2026-07-01"],
+                                                        fallbacks="default", **params)
+            except anthropic.BadRequestError as e:
+                if "credit balance" in str(e).lower():
+                    raise
+                resp = self.client.messages.create(**params)
+        except (anthropic.AuthenticationError, anthropic.PermissionDeniedError, anthropic.BadRequestError) as e:
+            # Account-level problems (no credit, bad key) will not fix themselves: go offline
+            # for the rest of the run and let the deterministic fallbacks take over.
+            print(f"[llm] API unavailable ({type(e).__name__}): {str(e)[:160]} -> continuing offline")
+            self.offline = True
+            return None
+        except anthropic.APIError as e:
+            print(f"[llm] call failed for {purpose} ({type(e).__name__}); using fallback for this item")
+            return None
         if resp.stop_reason == "refusal":
             return None
         text = next(b.text for b in resp.content if b.type == "text")
-        result = json.loads(text)
+        try:
+            result = json.loads(text)
+        except json.JSONDecodeError:
+            return None
         u = resp.usage
         rec = {"purpose": purpose, "model": resp.model, "input_tokens": u.input_tokens,
                "output_tokens": u.output_tokens,

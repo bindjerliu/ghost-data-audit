@@ -1,0 +1,5349 @@
+{
+ "intent:046e77ebd0b898af75c4332c": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "00fd268868683ae6",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "029a5c1f48efca44",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "02c27d218e571a23",
+     "reason": "Requests account closure and personal data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "03937480f6c03ba2",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "05843de4d685666d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "067f07ea872347bf",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "08015d19d613827b",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "085c0b95ff1c4b80",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "086ebbffe64ef344",
+     "reason": "Requests account deletion; allows required security record retention."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0921cc13f9d017e8",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0a14059fb768f2c8",
+     "reason": "Requests account and identity document deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0c0092a4d0975306",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0c364222c0575bd0",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0c7b505b98c579d8",
+     "reason": "Requests account and personal data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0d43c71ad666f541",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "100b122bc14d31b0",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "10f368c90b39cbd3",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "11403bc9f2f49797",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "115342d888e5fd42",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "12d0b1499fca70d5",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1333708dcb7a66fe",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "13643b5d168cd666",
+     "reason": "Requests account and personal data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "138921602b08238a",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1399d00bb57a0d8b",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "13b177a501cca3bd",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "140c5e28f3125088",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "14d1f395807d65c7",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "15cf599cea016fa1",
+     "reason": "Requests account and personal data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "170c3253dbfb4d83",
+     "reason": "Requests full account closure and stopping integration data sharing."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "18bd80907fea992e",
+     "reason": "Requests account and personal data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "19cd4d1f7b0dff58",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "19f18ea6ae9f4f9f",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1a7ad9f6f48f622e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1adb46d009734e21",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1b7acb903e765db7",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1b9deeab3aa99b96",
+     "reason": "Requests account and personal data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1c08556671c5cb72",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1ca9f4f2cca93e4b",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1d3f4a67e369fcc7",
+     "reason": "Requests record removal under both emails and stopping integrations."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1d854b50c40cb3e7",
+     "reason": "Requests account deletion."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3591,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1796,
+   "purpose": "intent",
+   "seconds": 15.65
+  }
+ },
+ "intent:0c3e671be626787c6c3f5982": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "4adf9a35d04caba4",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4b7a0a5f4d194262",
+     "reason": "Requests account closure and personal-data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4c014ddc3646d682",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4c5eac6bb771e7e6",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4c830d2ed876ebef",
+     "reason": "Requests deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4d710eb52ffc6ffd",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4d76f7c989341b75",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4db8d5add0f2be65",
+     "reason": "Requests account closure and personal-data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4dd7d30104a63358",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "50812865e602a463",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "519765b04f059e5e",
+     "reason": "Korean request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "51aef7c2ce6fae44",
+     "reason": "Requests account closure and personal-data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "526523758a6cef72",
+     "reason": "Portuguese request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "52acbc1ddb37f6ca",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "52c03ba8dfecfe0d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "547e9ae2199dc307",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "55a322c4b8699223",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "55d9f6ba408fb65e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "59055c91ea464e9b",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "59111debca516332",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "595c4ec93576f93d",
+     "reason": "Asks removal of personal data; allows required internal reference retention."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "598cb9570c7bd2c4",
+     "reason": "Phone number correction; account stays active."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5adbccc14dff7e28",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5ca59253f240ed9d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5cec9fa59482c576",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5d80fd6f8d2d375d",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5e921915b6b5b0ec",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "5e9a2eb97fee27c6",
+     "reason": "Login help; explicitly says do not close account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "608a59823c90ea96",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "61ca794aa8f0f46d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "61d30c7959532769",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "62ecf7f386c13cfd",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6307d273abdc44db",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "65a87b165e113aea",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "65e1ff1a2845ddec",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6682949802f1f1d5",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "670ba948ac4fb1db",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "67237b9018979614",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6935afa40ebdada5",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "697a0ae68044abfb",
+     "reason": "Requests account erasure."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3518,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1825,
+   "purpose": "intent",
+   "seconds": 14.59
+  }
+ },
+ "intent:19ae04b2eb63fb4c84ab21ef": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "d630a28dd185a193",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d69064765c36c07b",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d75dbf14bfc594ff",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d7603b28a91168ef",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d7cb81260a2c16c3",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d828cf455e4c8eb4",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d85fb9bb232d5d52",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d8c49ab5405ec99f",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d9080a8ca991d536",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d94233f07e6b30de",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "da082eb18654e54b",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "da3e258f4c1a70bc",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "da7bc3fe1c3946a4",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "db34aeafa60278af",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "db4b4fb761c4b0b3",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "db6fa173de2fae7e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "dcb86a6dcc0945c7",
+     "reason": "Asks to finish incomplete deletion of account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "dd0175cc64145574",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "dd7bebd42adee3f4",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "dda5d1c94cf0d15b",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "de1df2d3335fab91",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "deea4976b25fde5a",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "df1d479029c42a15",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "df1ec8db444fd975",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e055ad3707f0b3bb",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "e1bfdd0ba6d244ae",
+     "reason": "Only asks verification of already completed deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e33eea8fb041dec8",
+     "reason": "Permanent closure; backups allowed but profile unrecoverable."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e3996c9f178d7f7e",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e3ec832ee27b0437",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e47814fd46cc0585",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e4918891279dcad9",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e53b47ad6a42ea72",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e53ba72e379b3fd4",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e56e653000a4ec4f",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e5f19e280184146f",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e69b5947f4fa8792",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e6f21de7277d6a08",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e7a8a81d6c70b000",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e7edd8e0eceed978",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e7f3a93a2a3fe708",
+     "reason": "Close account and delete personal data."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3455,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1940,
+   "purpose": "intent",
+   "seconds": 15.95
+  }
+ },
+ "intent:3594eb432b0bd7e311183f27": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "1e6f39d673007de9",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1f998e3e6442d81e",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "215928d9830b2c61",
+     "reason": "Follow-up verifying own deletion left no leftover data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "21d71e0c454bb254",
+     "reason": "Wants account closed and personal data deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "229fe560e682d7a1",
+     "reason": "Wants account closed and personal data deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "248a34ff670c8fed",
+     "reason": "Asks removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "253fc3f786d285c4",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2562fa46e8c2a3f5",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "25ad38ea792d202f",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "25cba9a24547315e",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "26271413d7c39629",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "268170233c8aed6f",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "26d21a3aa53d80c8",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "28ade67584cec8f6",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "29ceb00ec5016a8e",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "29ddc8065113537d",
+     "reason": "Asks removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2b2162b47dd56acc",
+     "reason": "Asks removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2b49fd5d8d9be8e9",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2b9eb8e39774cbea",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2c21f76163bb64a0",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2c58cf3e480e1604",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2c5c85c1bc6e6813",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2ca80bc1ae807076",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2d723cfd8b703279",
+     "reason": "Wants account closed and personal data deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2e07c7eeef699fdf",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "30ca69b6116687f9",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "318a280414928fb7",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "32044747821967fc",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "324b44f5d66a2ba1",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "327aedb18afdec36",
+     "reason": "Wants account closed and personal data deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "32b94c04890efeb9",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "32bdd3666a02839b",
+     "reason": "Asks removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "32db1e5328273608",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "33fb733cbc090daf",
+     "reason": "Asks removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "340106b1018713bb",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "341ee2374fe815f2",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "344248b18dbf1295",
+     "reason": "Asks removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3445faa7c63495b3",
+     "reason": "Asks removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3507e0d9778e21b5",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "361d67e079aeb754",
+     "reason": "Permanent account deletion request."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3620,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1778,
+   "purpose": "intent",
+   "seconds": 14.06
+  }
+ },
+ "intent:35b0627fd28d303eb0b89aeb": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "a0a454d3f03c70e5",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a0add9d1eafbbb57",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a0afed736de48d7f",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a102f7b7b82bd05b",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a11c0e3ee83fe00c",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a242b65ce65127f5",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a2563a8cc22a7320",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "a33bd2e755a4535b",
+     "reason": "Access request; explicitly says not to delete."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a3527a3bc814762b",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a3667dfb333ab594",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a397f21b34e39ad6",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a3bf89b6a3032132",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a4302c6055bab7b1",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a444e5c47f310ead",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a49a87a2ef77c615",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a4ffcb88025cdee6",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a5b53705d9e6be30",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a6773389e3432b6f",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a7afd665bb6f7ff1",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a7e7222184783802",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "aabee8a27b22c9ec",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "abc5e79eda4730c0",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ac9c61c3bf87b6a6",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ad23146d68bcee6b",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "addcda9520586a07",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ae67ccc40a86d37c",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "aec5dda3b8e2182a",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "af653111f11a43ec",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "afc43749a50d6494",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "aff0a816031e2373",
+     "reason": "Deleting account; anonymous statistics retention allowed."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b066f20d86a651b9",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b07d9497aa194e49",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b09f975cad9f0729",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b0cab2afc0776392",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b1d00ee30f561414",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b2b5c54aba7e654b",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b2edf9469ddd10c2",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b31b14b383684133",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b3bcbbd28c90e1f1",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b41adab9a25ca6f8",
+     "reason": "Requests deletion of account and personal data."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3442,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1802,
+   "purpose": "intent",
+   "seconds": 15.9
+  }
+ },
+ "intent:39f7af4f6d560068e196b2ea": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "69af9d58d9b57efc",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "69d20dacb67f801c",
+     "reason": "Follow-up verifying own deletion; excludes another person's record."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6a0f9178c8770ca2",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6b1021abe1652724",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6b4eaab30d9ff201",
+     "reason": "Asks to confirm profile deleted and records non-identifying."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6b95666432dc1fb6",
+     "reason": "Remove leftover traces after deletion; stop syncs."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6bdb9724ceff4dd7",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6be7d716b0d1e5cb",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6c0c05a43d82b478",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6e2743962ef93d5c",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6e5da8add5a8d584",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "701e1b4280fd23a8",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "70457a5d2abd00e2",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "741cf3fc9d21bd5a",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7589b67f96a0cc1d",
+     "reason": "Remove profile and own personal details; shared conversation may remain."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "75d72d0db15c7a3e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7672d7f4fbaae17f",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "770136ceb8839e63",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "776e482b1a67e673",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "77e3db908d32ead5",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "78e90dfe46f9406c",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "794ab2006f6b5f90",
+     "reason": "Requests account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "797c116e21d7bec6",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "799c8c081d61e85d",
+     "reason": "Invoice request; explicitly keep profile."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7ab137aad21c4d14",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7b4a2ba7955026bb",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7b83d8bf2630a839",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7d155e82d7aab007",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7d9c6da4916e0e4b",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7da748f7609ab37e",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7de8107de359bcf7",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "80a41e4edbcdd934",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "80eee84590a890dc",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8125df3ad79ba47b",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "81d32c1de9694b8a",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "82a1f67e138e458d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "83bd213d734d8172",
+     "reason": "Requests account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "83d5182fbdf94aad",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "84297bea1a89668d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8468e67b4be532b6",
+     "reason": "Requests permanent account deletion."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3590,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1800,
+   "purpose": "intent",
+   "seconds": 16.06
+  }
+ },
+ "intent:3b027f5f5b5cb1ef5fd5402b": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": false,
+     "id": "aaace65596dcad3a",
+     "reason": "Access request for data copy; explicitly says not to delete or close."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 868,
+   "model": "claude-opus-5-5",
+   "output_tokens": 62,
+   "purpose": "intent",
+   "seconds": 5.81
+  }
+ },
+ "intent:443e966cbf6493f57e8b6c15": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "b4e7a5cd754ceb21",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b50e291723e76080",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b5dcbe3626620e59",
+     "reason": "Japanese request for complete account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b85ede2d496f048f",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b9bc5d06a27301ad",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b9c1e9ece9f34c1b",
+     "reason": "Requests account deletion with legal retention allowed."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ba2a55a13333f0b5",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ba771c7e38d386cc",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bb301d87ffa1dbf9",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bbf21dc5d3be66f0",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bc1c535d3c880cac",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bc464007e6662f5c",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bcf56fb55e0325d0",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "be2617a5b4d04eb0",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bed4ad6a50cd8344",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bfa95783b74a9501",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c033ac9e6859dd7d",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c08179ee73c87a85",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c1326f35a1cd154e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c16efd5414b3d2f2",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "c2654fd69d75d715",
+     "reason": "Email change request; wants to keep using service."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c2b980525f1d2ae5",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c578cb561dd45fce",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c7827781eabdcf56",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c7aebebc548ee72a",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c7ddb60ee77f04ea",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c86605fe5218572a",
+     "reason": "Follow-up to remove leftover personal details, keeping tombstone."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ca318283948a0601",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "cb8cd21217ee95bc",
+     "reason": "Requests audit verifying own prior deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ccf32b3374e6bc80",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "cdd4c1c14773df32",
+     "reason": "Data portability request; keep account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ce27e984c773f047",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "cebce50542705ce3",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d014f22a8686218e",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d062e30857d50d58",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d235c8e40b92c97f",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d2d55152856aaf20",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d305c8e06d5854a9",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d5b921e389571cd4",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d61b849553fd37b4",
+     "reason": "Requests permanent account deletion."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3610,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1831,
+   "purpose": "intent",
+   "seconds": 18.03
+  }
+ },
+ "intent:46746feb6d68737e9e07e57f": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "1e6f39d673007de9",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1f998e3e6442d81e",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "215928d9830b2c61",
+     "reason": "Asks that residual data tied to old email be removed after deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "21d71e0c454bb254",
+     "reason": "Close account and delete associated personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "229fe560e682d7a1",
+     "reason": "Close account and delete associated personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "248a34ff670c8fed",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "253fc3f786d285c4",
+     "reason": "Permanent account-deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2562fa46e8c2a3f5",
+     "reason": "Request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "25ad38ea792d202f",
+     "reason": "Requests account be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "25cba9a24547315e",
+     "reason": "Requests deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "26271413d7c39629",
+     "reason": "Permanent account-deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "268170233c8aed6f",
+     "reason": "Requests deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "26d21a3aa53d80c8",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "28ade67584cec8f6",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "29ceb00ec5016a8e",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "29ddc8065113537d",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2b2162b47dd56acc",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2b49fd5d8d9be8e9",
+     "reason": "Requests account be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2b9eb8e39774cbea",
+     "reason": "Request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2c21f76163bb64a0",
+     "reason": "Requests deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2c58cf3e480e1604",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2c5c85c1bc6e6813",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2ca80bc1ae807076",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2d723cfd8b703279",
+     "reason": "Close account and delete associated personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "2e07c7eeef699fdf",
+     "reason": "Request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "30ca69b6116687f9",
+     "reason": "Requests account be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "318a280414928fb7",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "32044747821967fc",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "324b44f5d66a2ba1",
+     "reason": "Requests account be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "327aedb18afdec36",
+     "reason": "Close account and delete associated personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "32b94c04890efeb9",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "32bdd3666a02839b",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "32db1e5328273608",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "33fb733cbc090daf",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "340106b1018713bb",
+     "reason": "Request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "341ee2374fe815f2",
+     "reason": "Requests account be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "344248b18dbf1295",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3445faa7c63495b3",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3507e0d9778e21b5",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "361d67e079aeb754",
+     "reason": "Permanent account-deletion request."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3460,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1910,
+   "purpose": "intent",
+   "seconds": 16.33
+  }
+ },
+ "intent:48235df0912f54e6ff950c8c": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "85537180eefc54c3",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "85b61ad9bc3d3208",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "85eb1e2219a8ba22",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "864d7b36707d00c6",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "870e60b9b073448f",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "88499ba8d7ff5bcc",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "885b016c9f28414c",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "890f7aea9543ffc1",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8a88681cce0efd57",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8d96fdf7ba01e6e4",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8e1940eb1d1d152a",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8e5448823a8b09b5",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8ef18caf29ce4b6d",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8f2f9d87fe5bda07",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8fc6520583d717c5",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "902e3a41303cf3bd",
+     "reason": "Wants account closed and personal details removed."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "911db66adb021f4c",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "926c18a438121aa0",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "93f1014ecb2407c3",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "942829228bbd76f4",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "946cd34f1f1223cf",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "950b62a7c20c3f2e",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9624da3ff33c4174",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "968ea76948f209da",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "969dabe8eb335fb8",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "96a952a09e469f00",
+     "reason": "French request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9720b84dfc8cf4cd",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "97ea83482a1921e3",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "98d5aee62747dc70",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "99c8fdfa4b5845b8",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9a88ccc42d3b5d84",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9bb717e0f67db075",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9c779c2a47592345",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9d5bf76ac8a5e382",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9dac8dcf8518c4fa",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9ea82e859f51da0d",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9ee7f9ffc62dc808",
+     "reason": "Asks removal of records linked to old and current emails."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9effdd22fbce6037",
+     "reason": "Follow-up deletion: remove leftover export copy after closure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9fc3e6447c6d76dd",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9fc9fd2ac2d51433",
+     "reason": "Wants account permanently deleted."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3648,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1832,
+   "purpose": "intent",
+   "seconds": 14.38
+  }
+ },
+ "intent:5abd670eac93551f48bd3784": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": false,
+     "id": "974204bbe460675d",
+     "reason": "Marketing opt-out only; explicitly wants to keep account and order history."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 701,
+   "model": "claude-opus-5-5",
+   "output_tokens": 64,
+   "purpose": "intent",
+   "seconds": 2.6
+  }
+ },
+ "intent:5ad50087ed3169358755907b": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "4adf9a35d04caba4",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4b7a0a5f4d194262",
+     "reason": "Requests account closure and personal-data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4c014ddc3646d682",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4c5eac6bb771e7e6",
+     "reason": "Requests start of account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4c830d2ed876ebef",
+     "reason": "Requests deletion of registered account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4d710eb52ffc6ffd",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4d76f7c989341b75",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4db8d5add0f2be65",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4dd7d30104a63358",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "50812865e602a463",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "519765b04f059e5e",
+     "reason": "Korean request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "51aef7c2ce6fae44",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "526523758a6cef72",
+     "reason": "Portuguese request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "52acbc1ddb37f6ca",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "52c03ba8dfecfe0d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "547e9ae2199dc307",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "55a322c4b8699223",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "55d9f6ba408fb65e",
+     "reason": "Requests permanent account deletion including copies."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "59055c91ea464e9b",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "59111debca516332",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "595c4ec93576f93d",
+     "reason": "Removal of personal data; tombstone retention allowed."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "598cb9570c7bd2c4",
+     "reason": "Phone number correction; account stays active."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5adbccc14dff7e28",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5ca59253f240ed9d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5cec9fa59482c576",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5d80fd6f8d2d375d",
+     "reason": "Requests closure and personal-data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "5e921915b6b5b0ec",
+     "reason": "Requests start of account deletion process."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "5e9a2eb97fee27c6",
+     "reason": "Login help; explicitly says do not close account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "608a59823c90ea96",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "61ca794aa8f0f46d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "61d30c7959532769",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "62ecf7f386c13cfd",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6307d273abdc44db",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "65a87b165e113aea",
+     "reason": "Requests closure and personal-data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "65e1ff1a2845ddec",
+     "reason": "Requests closure and personal-data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6682949802f1f1d5",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "670ba948ac4fb1db",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "67237b9018979614",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6935afa40ebdada5",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "697a0ae68044abfb",
+     "reason": "Requests account erasure."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3678,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1825,
+   "purpose": "intent",
+   "seconds": 15.01
+  }
+ },
+ "intent:6a961d9971757d5c1cd38fa6": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "b4e7a5cd754ceb21",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b50e291723e76080",
+     "reason": "Asks to permanently delete the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b5dcbe3626620e59",
+     "reason": "Japanese request for complete account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b85ede2d496f048f",
+     "reason": "Requests deletion of the registered account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b9bc5d06a27301ad",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b9c1e9ece9f34c1b",
+     "reason": "Requests account deletion with lawful retention."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ba2a55a13333f0b5",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ba771c7e38d386cc",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bb301d87ffa1dbf9",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bbf21dc5d3be66f0",
+     "reason": "Requests deletion of the registered account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bc1c535d3c880cac",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bc464007e6662f5c",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bcf56fb55e0325d0",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "be2617a5b4d04eb0",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bed4ad6a50cd8344",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "bfa95783b74a9501",
+     "reason": "Requests deletion of the registered account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c033ac9e6859dd7d",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c08179ee73c87a85",
+     "reason": "Asks to remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c1326f35a1cd154e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c16efd5414b3d2f2",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "c2654fd69d75d715",
+     "reason": "Email change request; wants to keep using service."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c2b980525f1d2ae5",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c578cb561dd45fce",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c7827781eabdcf56",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c7aebebc548ee72a",
+     "reason": "Requests deletion of the registered account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c7ddb60ee77f04ea",
+     "reason": "Asks to permanently delete the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "c86605fe5218572a",
+     "reason": "Asks to remove remaining personal details, keeping required reference."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ca318283948a0601",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "cb8cd21217ee95bc",
+     "reason": "Audit/confirmation of past deletion, not a new erasure request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ccf32b3374e6bc80",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "cdd4c1c14773df32",
+     "reason": "Data portability request; keep account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ce27e984c773f047",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "cebce50542705ce3",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d014f22a8686218e",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d062e30857d50d58",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d235c8e40b92c97f",
+     "reason": "Asks to permanently delete the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d2d55152856aaf20",
+     "reason": "Asks for account to be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d305c8e06d5854a9",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d5b921e389571cd4",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d61b849553fd37b4",
+     "reason": "Asks to permanently delete the account."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3450,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1847,
+   "purpose": "intent",
+   "seconds": 14.69
+  }
+ },
+ "intent:7ab5147c64faaa30ed8f7674": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "a151d9dc42971c12",
+     "reason": "German request to permanently delete account and all associated personal data."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 887,
+   "model": "claude-opus-5-5",
+   "output_tokens": 59,
+   "purpose": "intent",
+   "seconds": 2.64
+  }
+ },
+ "intent:83df95e8b3816bae0f41e1e3": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "365781b2a17adeea",
+     "reason": "Requests permanent deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3718c8a68e0fea2a",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "37c63b020e928c19",
+     "reason": "Requests account closure and personal data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "37cac93d4c1c1df8",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "38ae15cebdbcc4e2",
+     "reason": "Requests permanent deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3908b7d3c8d3fda9",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3954636de7418e5e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "39df7895b5eacd73",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3a231bb6fa93e360",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "3a2ee5d14b92a4a3",
+     "reason": "Access request; explicitly not an erasure request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3bcf205f62bceb1a",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3c762070111bfa25",
+     "reason": "Requests start of account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3c94425b1672f7b2",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3dce26fb1d5dd070",
+     "reason": "Asks to complete failed account deletion if data remains."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3de7c888e48ce2d4",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3e20300a1e237ec1",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3eedd238623fb0ce",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3ef37ae55a44c778",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3f84823c385fc0f8",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3fda81310169d033",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "40bf64e906472ba9",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "413455da7212d9f1",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "41a26a18241b8d02",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "41b695b028a83b6b",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "41c1fd4bd33d1012",
+     "reason": "Asks to remove remaining profile copies."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "42908a5dcdd50b3d",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "440ea5e2a73e22fe",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "44866cf567e538dc",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4687d498ac735f35",
+     "reason": "Spanish request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4783d949add4b4f1",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4794b9a2593ac4ee",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "47efe52d5fa6a196",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "481aa1f764fdf314",
+     "reason": "Requests start of account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "486f0beeacbb713c",
+     "reason": "Requests start of account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "48b15091e9c70483",
+     "reason": "Requests erasure of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "48c56e2fdf1058eb",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "48cc574a1170b483",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "48ffba33f491acce",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "49c9b9f6ab21c5d4",
+     "reason": "Status inquiry only; asks whether data removed, not to delete."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "49dfcee417a21393",
+     "reason": "Marketing opt-out only; keeps account."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3461,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1962,
+   "purpose": "intent",
+   "seconds": 16.6
+  }
+ },
+ "intent:8442194ae85e16491b49414e": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "00fd268868683ae6",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "029a5c1f48efca44",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "02c27d218e571a23",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "03937480f6c03ba2",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "05843de4d685666d",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "067f07ea872347bf",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "08015d19d613827b",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "085c0b95ff1c4b80",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "086ebbffe64ef344",
+     "reason": "Delete account; allowed security record retention still deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0921cc13f9d017e8",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0a14059fb768f2c8",
+     "reason": "Delete account and identity document."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0c0092a4d0975306",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0c364222c0575bd0",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0c7b505b98c579d8",
+     "reason": "Delete account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "0d43c71ad666f541",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "100b122bc14d31b0",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "10f368c90b39cbd3",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "11403bc9f2f49797",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "115342d888e5fd42",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "12d0b1499fca70d5",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1333708dcb7a66fe",
+     "reason": "Begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "13643b5d168cd666",
+     "reason": "Delete account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "138921602b08238a",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1399d00bb57a0d8b",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "13b177a501cca3bd",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "140c5e28f3125088",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "14d1f395807d65c7",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "15cf599cea016fa1",
+     "reason": "Delete account and personal data."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "170c3253dbfb4d83",
+     "reason": "Asks closure and stop data sharing, no deletion requested."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "18bd80907fea992e",
+     "reason": "Delete account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "19cd4d1f7b0dff58",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "19f18ea6ae9f4f9f",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1a7ad9f6f48f622e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1adb46d009734e21",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1b7acb903e765db7",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1b9deeab3aa99b96",
+     "reason": "Delete account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1c08556671c5cb72",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1ca9f4f2cca93e4b",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1d3f4a67e369fcc7",
+     "reason": "Remove records under both email addresses."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "1d854b50c40cb3e7",
+     "reason": "Requests account deletion."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3431,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1904,
+   "purpose": "intent",
+   "seconds": 17.75
+  }
+ },
+ "intent:8e139a22111735f429f6e432": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "365781b2a17adeea",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3718c8a68e0fea2a",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "37c63b020e928c19",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "37cac93d4c1c1df8",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "38ae15cebdbcc4e2",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3908b7d3c8d3fda9",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3954636de7418e5e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "39df7895b5eacd73",
+     "reason": "Wants unused account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3a231bb6fa93e360",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "3a2ee5d14b92a4a3",
+     "reason": "Access request; explicitly not erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3bcf205f62bceb1a",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3c762070111bfa25",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3c94425b1672f7b2",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3dce26fb1d5dd070",
+     "reason": "Follow-up to complete failed deletion (Spanish)."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3de7c888e48ce2d4",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3e20300a1e237ec1",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3eedd238623fb0ce",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3ef37ae55a44c778",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3f84823c385fc0f8",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "3fda81310169d033",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "40bf64e906472ba9",
+     "reason": "Wants unused account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "413455da7212d9f1",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "41a26a18241b8d02",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "41b695b028a83b6b",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "41c1fd4bd33d1012",
+     "reason": "Asks removal of leftover profile copies after deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "42908a5dcdd50b3d",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "440ea5e2a73e22fe",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "44866cf567e538dc",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4687d498ac735f35",
+     "reason": "Requests permanent account deletion (Spanish)."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4783d949add4b4f1",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "4794b9a2593ac4ee",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "47efe52d5fa6a196",
+     "reason": "Requests account erasure including linked identifiers."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "481aa1f764fdf314",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "486f0beeacbb713c",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "48b15091e9c70483",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "48c56e2fdf1058eb",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "48cc574a1170b483",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "48ffba33f491acce",
+     "reason": "Wants unused account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "49c9b9f6ab21c5d4",
+     "reason": "Verification of own failed deletion request."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "49dfcee417a21393",
+     "reason": "Marketing opt-out only; keeps account."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3621,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1823,
+   "purpose": "intent",
+   "seconds": 15.01
+  }
+ },
+ "intent:9cfdc3a618746b89c16de115": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "d630a28dd185a193",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d69064765c36c07b",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d75dbf14bfc594ff",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d7603b28a91168ef",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d7cb81260a2c16c3",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d828cf455e4c8eb4",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d85fb9bb232d5d52",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d8c49ab5405ec99f",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d9080a8ca991d536",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "d94233f07e6b30de",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "da082eb18654e54b",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "da3e258f4c1a70bc",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "da7bc3fe1c3946a4",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "db34aeafa60278af",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "db4b4fb761c4b0b3",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "db6fa173de2fae7e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "dcb86a6dcc0945c7",
+     "reason": "Follow-up asking to finish incomplete deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "dd0175cc64145574",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "dd7bebd42adee3f4",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "dda5d1c94cf0d15b",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "de1df2d3335fab91",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "deea4976b25fde5a",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "df1d479029c42a15",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "df1ec8db444fd975",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e055ad3707f0b3bb",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e1bfdd0ba6d244ae",
+     "reason": "Verification follow-up on own completed deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e33eea8fb041dec8",
+     "reason": "Permanent closure, allowing non-restorable backups."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e3996c9f178d7f7e",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e3ec832ee27b0437",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e47814fd46cc0585",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e4918891279dcad9",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e53b47ad6a42ea72",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e53ba72e379b3fd4",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e56e653000a4ec4f",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e5f19e280184146f",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e69b5947f4fa8792",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e6f21de7277d6a08",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e7a8a81d6c70b000",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e7edd8e0eceed978",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e7f3a93a2a3fe708",
+     "reason": "Requests account closure and data deletion."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3615,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1801,
+   "purpose": "intent",
+   "seconds": 14.72
+  }
+ },
+ "intent:9e2cc4fc4c05f457c091d061": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": false,
+     "id": "aaace65596dcad3a",
+     "reason": "Access request for data copy; explicitly says not to delete or close."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 708,
+   "model": "claude-opus-5-5",
+   "output_tokens": 62,
+   "purpose": "intent",
+   "seconds": 3.97
+  }
+ },
+ "intent:c26ddd7e3fad301edf0b99c5": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "85537180eefc54c3",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "85b61ad9bc3d3208",
+     "reason": "Requests deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "85eb1e2219a8ba22",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "864d7b36707d00c6",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "870e60b9b073448f",
+     "reason": "Asks to remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "88499ba8d7ff5bcc",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "885b016c9f28414c",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "890f7aea9543ffc1",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8a88681cce0efd57",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8d96fdf7ba01e6e4",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8e1940eb1d1d152a",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8e5448823a8b09b5",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8ef18caf29ce4b6d",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8f2f9d87fe5bda07",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8fc6520583d717c5",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "902e3a41303cf3bd",
+     "reason": "Asks to close account and remove personal details."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "911db66adb021f4c",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "926c18a438121aa0",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "93f1014ecb2407c3",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "942829228bbd76f4",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "946cd34f1f1223cf",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "950b62a7c20c3f2e",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9624da3ff33c4174",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "968ea76948f209da",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "969dabe8eb335fb8",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "96a952a09e469f00",
+     "reason": "French request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9720b84dfc8cf4cd",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "97ea83482a1921e3",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "98d5aee62747dc70",
+     "reason": "Requests deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "99c8fdfa4b5845b8",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9a88ccc42d3b5d84",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9bb717e0f67db075",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9c779c2a47592345",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9d5bf76ac8a5e382",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9dac8dcf8518c4fa",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9ea82e859f51da0d",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9ee7f9ffc62dc808",
+     "reason": "Asks to remove personal records linked to old and current emails."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9effdd22fbce6037",
+     "reason": "Asks to delete remaining personal data export file."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9fc3e6447c6d76dd",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "9fc9fd2ac2d51433",
+     "reason": "Wants account permanently deleted."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3488,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1928,
+   "purpose": "intent",
+   "seconds": 19.52
+  }
+ },
+ "intent:cb2855887f4093d95b7cdb2d": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "e815af3dc4789380",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e9212ec11b76c213",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e9fd73be07e1c136",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ea4f7ab77750359c",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "eaad994cece57b0f",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "eb10ea53ee4fc83e",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ec4152185577541c",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ec6243b429e74266",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ec93552d90751c9d",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ed578d33f1ab79f2",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ed93d9acf210819b",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ee0a8c465c08f47c",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ee45e359efd3034e",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ee76503d239b0dbf",
+     "reason": "Requests start of account deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "ee97b3d731305d80",
+     "reason": "Marketing opt-out only; explicitly not deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f07ecb75e03f7b6e",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f081677e9c9635ed",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "f18ff8242d7eaab5",
+     "reason": "Correction request; explicitly keep records."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f1edc1853b4954d0",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f203cd5e98b0c1c8",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f240def58f5ba384",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f319b27c48d90c1b",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f4373a5a8b446a07",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f43e271794487d84",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f4514a0dbfc21c6e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f4ee1100ffa6a03b",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f66fc4af2e705d0f",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f70c73fcc4cd5503",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f74e8e6e698108af",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f7f3e19ad599bcdd",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f7fdd10da1ef9cb7",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f829f65631425498",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f8cf396a767721d0",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f8d41bc22884c9a2",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "fb8f214b716976bb",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "fbc1892e29750dbe",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ff18629c6b1e6519",
+     "reason": "Follow-up to remove leftover profile copy after deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ffae447c34c70c43",
+     "reason": "Requests removal of account and personal information."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3416,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1694,
+   "purpose": "intent",
+   "seconds": 14.46
+  }
+ },
+ "intent:de5237960d5651ddf0124e62": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "a151d9dc42971c12",
+     "reason": "German request to permanently delete account and all associated personal data."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 727,
+   "model": "claude-opus-5-5",
+   "output_tokens": 59,
+   "purpose": "intent",
+   "seconds": 2.51
+  }
+ },
+ "intent:e7d9a36d2bbfaa1a661f549c": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "69af9d58d9b57efc",
+     "reason": "Explicit request for permanent account deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "69d20dacb67f801c",
+     "reason": "Only asks to verify a prior deletion; no new erasure request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6a0f9178c8770ca2",
+     "reason": "Requests deletion of the registered account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6b1021abe1652724",
+     "reason": "Explicit permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "6b4eaab30d9ff201",
+     "reason": "Asks to check and confirm status, not a new deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6b95666432dc1fb6",
+     "reason": "Asks to remove remaining personal data traces after deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6bdb9724ceff4dd7",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6be7d716b0d1e5cb",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6c0c05a43d82b478",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6e2743962ef93d5c",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "6e5da8add5a8d584",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "701e1b4280fd23a8",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "70457a5d2abd00e2",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "741cf3fc9d21bd5a",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7589b67f96a0cc1d",
+     "reason": "Asks to remove profile and personal details."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "75d72d0db15c7a3e",
+     "reason": "Explicit permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7672d7f4fbaae17f",
+     "reason": "Remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "770136ceb8839e63",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "776e482b1a67e673",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "77e3db908d32ead5",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "78e90dfe46f9406c",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "794ab2006f6b5f90",
+     "reason": "Asks to begin account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "797c116e21d7bec6",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "799c8c081d61e85d",
+     "reason": "Invoice request; explicitly keep profile."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7ab137aad21c4d14",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7b4a2ba7955026bb",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7b83d8bf2630a839",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7d155e82d7aab007",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7d9c6da4916e0e4b",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7da748f7609ab37e",
+     "reason": "Close account and delete personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "7de8107de359bcf7",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "80a41e4edbcdd934",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "80eee84590a890dc",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8125df3ad79ba47b",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "81d32c1de9694b8a",
+     "reason": "Explicit permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "82a1f67e138e458d",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "83bd213d734d8172",
+     "reason": "Asks to begin account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "83d5182fbdf94aad",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "84297bea1a89668d",
+     "reason": "Permanent account deletion request."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "8468e67b4be532b6",
+     "reason": "Requests permanent account deletion."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3430,
+   "model": "claude-opus-5-5",
+   "output_tokens": 2078,
+   "purpose": "intent",
+   "seconds": 17.3
+  }
+ },
+ "intent:e9d1d4413a0f50fd15827a30": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "e815af3dc4789380",
+     "reason": "Asks to remove account and linked personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e9212ec11b76c213",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "e9fd73be07e1c136",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ea4f7ab77750359c",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "eaad994cece57b0f",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "eb10ea53ee4fc83e",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ec4152185577541c",
+     "reason": "Asks for account to be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ec6243b429e74266",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ec93552d90751c9d",
+     "reason": "Asks to erase the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ed578d33f1ab79f2",
+     "reason": "Close account and delete associated personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ed93d9acf210819b",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ee0a8c465c08f47c",
+     "reason": "Asks to permanently delete the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ee45e359efd3034e",
+     "reason": "Asks to erase the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ee76503d239b0dbf",
+     "reason": "Asks to begin account deletion process."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "ee97b3d731305d80",
+     "reason": "Marketing opt-out only; explicitly not requesting deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f07ecb75e03f7b6e",
+     "reason": "Asks for account to be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f081677e9c9635ed",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "f18ff8242d7eaab5",
+     "reason": "Name correction request; explicitly keep records."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f1edc1853b4954d0",
+     "reason": "Requests deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f203cd5e98b0c1c8",
+     "reason": "Requests deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f240def58f5ba384",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f319b27c48d90c1b",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f4373a5a8b446a07",
+     "reason": "Asks to permanently delete the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f43e271794487d84",
+     "reason": "Asks to erase the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f4514a0dbfc21c6e",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f4ee1100ffa6a03b",
+     "reason": "Requests deletion of the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f66fc4af2e705d0f",
+     "reason": "Asks to remove account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f70c73fcc4cd5503",
+     "reason": "Asks to erase the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f74e8e6e698108af",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f7f3e19ad599bcdd",
+     "reason": "Asks to erase the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f7fdd10da1ef9cb7",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f829f65631425498",
+     "reason": "Asks for account to be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f8cf396a767721d0",
+     "reason": "Asks to erase the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "f8d41bc22884c9a2",
+     "reason": "Close account and delete associated personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "fb8f214b716976bb",
+     "reason": "Asks for account to be erased."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "fbc1892e29750dbe",
+     "reason": "Asks to erase the account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ff18629c6b1e6519",
+     "reason": "Asks to remove remaining old profile personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ffae447c34c70c43",
+     "reason": "Asks to remove account and personal information."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3256,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1729,
+   "purpose": "intent",
+   "seconds": 14.04
+  }
+ },
+ "intent:f314b935779cae9e5680c55d": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": true,
+     "id": "a0a454d3f03c70e5",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a0add9d1eafbbb57",
+     "reason": "Requests erasure of linked account."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a0afed736de48d7f",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a102f7b7b82bd05b",
+     "reason": "Requests start of account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a11c0e3ee83fe00c",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a242b65ce65127f5",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a2563a8cc22a7320",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": false,
+     "id": "a33bd2e755a4535b",
+     "reason": "Access request; explicitly says do not delete."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a3527a3bc814762b",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a3667dfb333ab594",
+     "reason": "Requests start of account deletion process."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a397f21b34e39ad6",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a3bf89b6a3032132",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a4302c6055bab7b1",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a444e5c47f310ead",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a49a87a2ef77c615",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a4ffcb88025cdee6",
+     "reason": "Wants account permanently deleted."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a5b53705d9e6be30",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a6773389e3432b6f",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a7afd665bb6f7ff1",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "a7e7222184783802",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "aabee8a27b22c9ec",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "abc5e79eda4730c0",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ac9c61c3bf87b6a6",
+     "reason": "Requests account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ad23146d68bcee6b",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "addcda9520586a07",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "ae67ccc40a86d37c",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "aec5dda3b8e2182a",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "af653111f11a43ec",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "afc43749a50d6494",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "aff0a816031e2373",
+     "reason": "Deleting account; allows only anonymous statistics."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b066f20d86a651b9",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b07d9497aa194e49",
+     "reason": "Requests deletion of account and personal data."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b09f975cad9f0729",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b0cab2afc0776392",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b1d00ee30f561414",
+     "reason": "Requests account closure and data deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b2b5c54aba7e654b",
+     "reason": "Requests removal of account and personal information."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b2edf9469ddd10c2",
+     "reason": "Requests permanent account deletion."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b31b14b383684133",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b3bcbbd28c90e1f1",
+     "reason": "Requests account erasure."
+    },
+    {
+     "authorizes_deletion": true,
+     "id": "b41adab9a25ca6f8",
+     "reason": "Requests deletion of account and personal data."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3602,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1789,
+   "purpose": "intent",
+   "seconds": 14.45
+  }
+ },
+ "intent:f985da14e25c6f584437affe": {
+  "result": {
+   "results": [
+    {
+     "authorizes_deletion": false,
+     "id": "974204bbe460675d",
+     "reason": "Marketing opt-out only; explicitly wants to keep account and order history."
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 861,
+   "model": "claude-opus-5-5",
+   "output_tokens": 64,
+   "purpose": "intent",
+   "seconds": 2.77
+  }
+ },
+ "vision:evidence_04:2e16f337c5a3df934553d74b": {
+  "result": {
+   "artifact_summary": "Northstar Shop Customer Operations admin console customer profile for Haruka Sato (user_11, account_5762), Silver tier, showing email, phone, two orders (ORD-20265762 delivered, ORD-20265518 returned), and support ticket CS-8538 / support_9538. Captured 2026-09-26T11:00:00Z.",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Haruka Sato",
+      "user_11",
+      "haruka.s1838@zoho.com",
+      "+81 90 7610 2507"
+     ],
+     "observed_at": "2026-09-26T11:00:00Z",
+     "record_type": "USER_PROFILE",
+     "references": [
+      "ORD-20265762",
+      "ORD-20265518",
+      "CS-8538",
+      "support_9538"
+     ],
+     "resource_id": "account_5762",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Haruka Sato",
+      "user_11"
+     ],
+     "observed_at": "2026-09-26T11:00:00Z",
+     "record_type": "SUPPORT_MESSAGE",
+     "references": [
+      "CS-8538"
+     ],
+     "resource_id": "support_9538",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Haruka Sato",
+      "user_11"
+     ],
+     "observed_at": "2026-09-26T11:00:00Z",
+     "record_type": "OTHER",
+     "references": [],
+     "resource_id": "ORD-20265762",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Haruka Sato",
+      "user_11"
+     ],
+     "observed_at": "2026-09-26T11:00:00Z",
+     "record_type": "OTHER",
+     "references": [],
+     "resource_id": "ORD-20265518",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4506,
+   "model": "claude-opus-5-5",
+   "output_tokens": 681,
+   "purpose": "vision:evidence_04",
+   "seconds": 9.73
+  }
+ },
+ "vision:evidence_09:6536438b213cd38cce96e5dd": {
+  "result": {
+   "artifact_summary": "Search Console (prod-eu, index customer_directory_v3) customer search for email:g.silva76@gmail.com executed 01 Sep 2026 06:00:14 UTC returning 2 hits: search_428 (Gabriel Silva, g.silva76@gmail.com, user_13, indexed 2026-09-01T05:58:21Z) and search_1874 (g.silva76.jr@gmail.com, indexed 05:55:03 UTC). Activity log also shows earlier queries for customer_reference:user_9842 and display_name \"Aditi Jain\" (1 hit each, no record ids shown).",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Gabriel Silva",
+      "g.silva76@gmail.com",
+      "user_13"
+     ],
+     "observed_at": "2026-09-01T06:00:14Z",
+     "record_type": "SEARCH_INDEX_ENTRY",
+     "references": [],
+     "resource_id": "search_428",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "g.silva76.jr@gmail.com"
+     ],
+     "observed_at": "2026-09-01T06:00:14Z",
+     "record_type": "SEARCH_INDEX_ENTRY",
+     "references": [],
+     "resource_id": "search_1874",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4311,
+   "model": "claude-opus-5-5",
+   "output_tokens": 498,
+   "purpose": "vision:evidence_09",
+   "seconds": 6.4
+  }
+ },
+ "vision:evidence_14:ddfe9e4067b8c6dfd521fec9": {
+  "result": {
+   "artifact_summary": "BridgeOps connector management console (Production, eu-west, 07 Aug 2026 08:00 UTC) showing the Connections topology. Two customer-scoped data flows, data_flow_1121 (selector jain.aditi@gmail.com) and data_flow_9846 (selector lucia-torres@gmail.com), are continuously syncing to customer_analytics_warehouse. The side panel shows data_flow_1121 as Healthy, with its last delivery of 124 events at 07:59:42. The other two connectors (Order notifications and Delivery tracking) are generic event flows not tied to a customer, so they are not included as records.",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": true,
+     "identifiers": [
+      "jain.aditi@gmail.com"
+     ],
+     "observed_at": "2026-08-07T07:59:42Z",
+     "record_type": "DATA_FLOW",
+     "references": [
+      "customer_analytics_warehouse"
+     ],
+     "resource_id": "data_flow_1121",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": true,
+     "identifiers": [
+      "lucia-torres@gmail.com"
+     ],
+     "observed_at": "2026-08-07T07:59:36Z",
+     "record_type": "DATA_FLOW",
+     "references": [
+      "customer_analytics_warehouse"
+     ],
+     "resource_id": "data_flow_9846",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4439,
+   "model": "claude-opus-5-5",
+   "output_tokens": 691,
+   "purpose": "vision:evidence_14",
+   "seconds": 7.29
+  }
+ },
+ "vision:evidence_18:553e05035c8690a393e33a42": {
+  "result": {
+   "artifact_summary": "Northstar Shop customer statement NST-2026-0718-1842 (account history report, evidence_18, captured 2026-07-18T11:00:00Z) for customer Ingrid Dahl (user_18, ingrid.dahl@outlook.com) covering order ORD-20261260 for a smart desk lamp (total EUR 71.93, paid by Visa ending 4821, delivered 14 Jul) with delivery address in Trondheim, Norway.",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Ingrid Dahl",
+      "user_18",
+      "ingrid.dahl@outlook.com"
+     ],
+     "observed_at": "2026-07-18T11:00:00Z",
+     "record_type": "OTHER",
+     "references": [
+      "ORD-20261260",
+      "evidence/documents/account_history_report_20260718.pdf"
+     ],
+     "resource_id": "NST-2026-0718-1842",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 5615,
+   "model": "claude-opus-5-5",
+   "output_tokens": 341,
+   "purpose": "vision:evidence_18",
+   "seconds": 6.43
+  }
+ },
+ "vision:evidence_19:c2b965c25ccf3ac2c07ddf24": {
+  "result": {
+   "artifact_summary": "Pulse Analytics (Northstar Shop, production) user profile screen for Omar Darwish (user_20, analytics_7438, darwish.omar@icloud.com) showing an active analytics profile with event timeline (5 events on 13 Jul 2026), 12 sessions, 2 completed orders, USD 167.42 revenue, last activity 13 Jul 2026 14:22 UTC, first seen 21 Apr 2026 09:14 UTC. Evidence captured 2026-07-13T10:00:00Z.",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Omar Darwish",
+      "user_20",
+      "darwish.omar@icloud.com"
+     ],
+     "observed_at": "2026-07-13T10:00:00Z",
+     "record_type": "ANALYTICS_PROFILE",
+     "references": [],
+     "resource_id": "analytics_7438",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4442,
+   "model": "claude-opus-5-5",
+   "output_tokens": 336,
+   "purpose": "vision:evidence_19",
+   "seconds": 4.4
+  }
+ },
+ "vision:evidence_23:1ee86447f0c18cf9f09413cc": {
+  "result": {
+   "artifact_summary": "Northstar Shop Customer Download Center admin screenshot (Data exports page, Production) listing 4 customer export jobs. export_1261 (customer_export_1261.zip, marcus.lee@northstar.shop) is Collecting. export_1260 (customer_export_1260.zip, ingrid.dahl@outlook.com) is Ready, created 18 Jun 2026 06:42 UTC, expires 25 Jun 2026 06:42 UTC, 18.4 MB, download count 0, and includes Profile, Orders and Saved addresses. export_1259 (sara.kim@northstar.shop) is Packaging. export_1258 (daniel.park@northstar.shop) is Ready. The list shows 'Updated moments ago'; the artifact was captured 2026-06-18T12:00:00Z.",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "marcus.lee@northstar.shop"
+     ],
+     "observed_at": "2026-06-18T12:00:00Z",
+     "record_type": "USER_EXPORT",
+     "references": [
+      "customer_export_1261.zip"
+     ],
+     "resource_id": "export_1261",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "ingrid.dahl@outlook.com"
+     ],
+     "observed_at": "2026-06-18T12:00:00Z",
+     "record_type": "USER_EXPORT",
+     "references": [
+      "customer_export_1260.zip"
+     ],
+     "resource_id": "export_1260",
+     "restore_allowed": null,
+     "retained_until": "2026-06-25T06:42:00Z",
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "sara.kim@northstar.shop"
+     ],
+     "observed_at": "2026-06-18T12:00:00Z",
+     "record_type": "USER_EXPORT",
+     "references": [
+      "customer_export_1259.zip"
+     ],
+     "resource_id": "export_1259",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "daniel.park@northstar.shop"
+     ],
+     "observed_at": "2026-06-18T12:00:00Z",
+     "record_type": "USER_EXPORT",
+     "references": [
+      "customer_export_1258.zip"
+     ],
+     "resource_id": "export_1258",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4307,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1066,
+   "purpose": "vision:evidence_23",
+   "seconds": 9.99
+  }
+ },
+ "vision:evidence_27:b20121c4e422d1d22db7b05c": {
+  "result": {
+   "artifact_summary": "Finance Operations register of disputed orders and tax records for May 2026 (generated 29 May 2026 08:00 UTC, source legal_retention_service). Lists six order records tied to user ids, each with a dispute or tax type, invoice date, amount, retain-until date (2033) and owner initials. No names, emails or phone numbers are shown.",
+   "records": [
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_08"
+     ],
+     "observed_at": "2026-05-29T08:00:00Z",
+     "record_type": "OTHER",
+     "references": [],
+     "resource_id": "ORD-20264118",
+     "restore_allowed": null,
+     "retained_until": "2033-05-04",
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_12"
+     ],
+     "observed_at": "2026-05-29T08:00:00Z",
+     "record_type": "OTHER",
+     "references": [],
+     "resource_id": "ORD-20264207",
+     "restore_allowed": null,
+     "retained_until": "2033-05-09",
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_17"
+     ],
+     "observed_at": "2026-05-29T08:00:00Z",
+     "record_type": "OTHER",
+     "references": [],
+     "resource_id": "ORD-20264319",
+     "restore_allowed": null,
+     "retained_until": "2033-05-14",
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_21"
+     ],
+     "observed_at": "2026-05-29T08:00:00Z",
+     "record_type": "OTHER",
+     "references": [],
+     "resource_id": "ORD-20264402",
+     "restore_allowed": null,
+     "retained_until": "2033-05-18",
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_24"
+     ],
+     "observed_at": "2026-05-29T08:00:00Z",
+     "record_type": "OTHER",
+     "references": [],
+     "resource_id": "ORD-20264511",
+     "restore_allowed": null,
+     "retained_until": "2033-05-23",
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_29"
+     ],
+     "observed_at": "2026-05-29T08:00:00Z",
+     "record_type": "OTHER",
+     "references": [],
+     "resource_id": "ORD-20264600",
+     "restore_allowed": null,
+     "retained_until": "2033-05-28",
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 5901,
+   "model": "claude-opus-5-5",
+   "output_tokens": 839,
+   "purpose": "vision:evidence_27",
+   "seconds": 8.69
+  }
+ },
+ "vision:evidence_28:b957df727d3f50fe6487b44a": {
+  "result": {
+   "artifact_summary": "Helpline Console (production) screenshot of support ticket CS-5034 'Where is my delivery?' (support_1034) for customer Kofi Agyeman (kagyeman8947@fastmail.com), assigned to Maya Chen, showing a 4-message conversation and linked order ORD-20265034 (running shoes, in transit, SwiftShip tracking SWF-884103, expected 26 May 2026). Captured 2026-05-24T07:00:00Z.",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Kofi Agyeman",
+      "kagyeman8947@fastmail.com"
+     ],
+     "observed_at": "2026-05-24T07:00:00Z",
+     "record_type": "SUPPORT_MESSAGE",
+     "references": [
+      "CS-5034",
+      "ORD-20265034"
+     ],
+     "resource_id": "support_1034",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-05-24T07:00:00Z",
+     "record_type": "OTHER",
+     "references": [
+      "SWF-884103",
+      "CS-5034"
+     ],
+     "resource_id": "ORD-20265034",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4504,
+   "model": "claude-opus-5-5",
+   "output_tokens": 450,
+   "purpose": "vision:evidence_28",
+   "seconds": 5.33
+  }
+ },
+ "vision:evidence_32:e6a208fac2ab2a6ec9f6a1fa": {
+  "result": {
+   "artifact_summary": "Vault Recovery Manager screenshot (backup_service, captured 2026-04-29T09:00:00Z) of 'Customer-platform archives' (Northstar Production weekly snapshots). It lists 4 archive records, backup_9291, backup_9288, backup_9287 and backup_9286, all created 26 Apr 02:00, AES-256 encrypted, Archive tier, each tied to a customer email. The detail panel for backup_9287 (areed1433@gmail.com) shows the path s3://northstar-backups/customer-platform/weekly/segment-42-20260426.tar.zst, a verified checksum and a retention end of 26 Jul 2026; no restore block is shown. The activity feed also mentions completed restores of backup_9286 and backup_9281.",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "bluepeakco@outlook.com"
+     ],
+     "observed_at": "2026-04-29T09:00:00Z",
+     "record_type": "BACKUP_ARCHIVE",
+     "references": [],
+     "resource_id": "backup_9291",
+     "restore_allowed": true,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "miller.logistics@company.com"
+     ],
+     "observed_at": "2026-04-29T09:00:00Z",
+     "record_type": "BACKUP_ARCHIVE",
+     "references": [],
+     "resource_id": "backup_9288",
+     "restore_allowed": true,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "areed1433@gmail.com"
+     ],
+     "observed_at": "2026-04-29T09:00:00Z",
+     "record_type": "BACKUP_ARCHIVE",
+     "references": [
+      "s3://northstar-backups/customer-platform/weekly/segment-42-20260426.tar.zst"
+     ],
+     "resource_id": "backup_9287",
+     "restore_allowed": true,
+     "retained_until": "2026-07-26",
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "summit-retail@company.com"
+     ],
+     "observed_at": "2026-04-29T09:00:00Z",
+     "record_type": "BACKUP_ARCHIVE",
+     "references": [],
+     "resource_id": "backup_9286",
+     "restore_allowed": true,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": null,
+     "record_type": "BACKUP_ARCHIVE",
+     "references": [],
+     "resource_id": "backup_9281",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "UNKNOWN"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4439,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1183,
+   "purpose": "vision:evidence_32",
+   "seconds": 10.93
+  }
+ },
+ "vision:evidence_37:dec1e47dfaff30bd757cbdd4": {
+  "result": {
+   "artifact_summary": "Sentinel (security_service) Account events view filtered to subject user_03, 18-26 Aug 2026 UTC, showing 6 signed security audit events (all integrity Valid) in partition 2026-Q3, including account closure recorded on 2026-08-25T04:03:00Z. Captured 2026-09-05T07:00:00Z.",
+   "records": [
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_03"
+     ],
+     "observed_at": "2026-09-05T07:00:00Z",
+     "record_type": "SECURITY_AUDIT_LOG",
+     "references": [],
+     "resource_id": "audit_record_003",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_03"
+     ],
+     "observed_at": "2026-09-05T07:00:00Z",
+     "record_type": "SECURITY_AUDIT_LOG",
+     "references": [],
+     "resource_id": "audit_record_002",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_03"
+     ],
+     "observed_at": "2026-09-05T07:00:00Z",
+     "record_type": "SECURITY_AUDIT_LOG",
+     "references": [],
+     "resource_id": "audit_record_001",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_03"
+     ],
+     "observed_at": "2026-09-05T07:00:00Z",
+     "record_type": "SECURITY_AUDIT_LOG",
+     "references": [],
+     "resource_id": "audit_record_006",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_03"
+     ],
+     "observed_at": "2026-09-05T07:00:00Z",
+     "record_type": "SECURITY_AUDIT_LOG",
+     "references": [],
+     "resource_id": "audit_record_005",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_03"
+     ],
+     "observed_at": "2026-09-05T07:00:00Z",
+     "record_type": "SECURITY_AUDIT_LOG",
+     "references": [],
+     "resource_id": "audit_record_004",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4309,
+   "model": "claude-opus-5-5",
+   "output_tokens": 870,
+   "purpose": "vision:evidence_37",
+   "seconds": 8.1
+  }
+ },
+ "vision:evidence_42:d49cbf5a778d3299252472af": {
+  "result": {
+   "artifact_summary": "Customer Reference Registry screenshot (Production, eu-west) for customer key user_17, marked 'Retained reference', owned by Account Platform; created 11 Jan 2024 08:42 UTC, most recent update 10 Mar 2026 07:18 UTC. It lists 4 linked records, all with status Active: order ORD-20263245, support cases CS-3245 and CS-3378, and finance record FIN-7742. No names, emails or phone numbers are visible.",
+   "records": [
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_17"
+     ],
+     "observed_at": "2026-03-10T07:18:00Z",
+     "record_type": "USER_PROFILE",
+     "references": [
+      "ORD-20263245",
+      "CS-3245",
+      "CS-3378",
+      "FIN-7742"
+     ],
+     "resource_id": "user_17",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_17"
+     ],
+     "observed_at": "2026-03-10T07:18:00Z",
+     "record_type": "OTHER",
+     "references": [
+      "user_17"
+     ],
+     "resource_id": "ORD-20263245",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_17"
+     ],
+     "observed_at": "2026-03-10T07:18:00Z",
+     "record_type": "SUPPORT_MESSAGE",
+     "references": [
+      "user_17"
+     ],
+     "resource_id": "CS-3245",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_17"
+     ],
+     "observed_at": "2026-03-10T07:18:00Z",
+     "record_type": "SUPPORT_MESSAGE",
+     "references": [
+      "user_17"
+     ],
+     "resource_id": "CS-3378",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_17"
+     ],
+     "observed_at": "2026-03-10T07:18:00Z",
+     "record_type": "OTHER",
+     "references": [
+      "user_17"
+     ],
+     "resource_id": "FIN-7742",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4310,
+   "model": "claude-opus-5-5",
+   "output_tokens": 796,
+   "purpose": "vision:evidence_42",
+   "seconds": 7.43
+  }
+ },
+ "vision:evidence_46:0c9b7e633758ee565a6f9a85": {
+  "result": {
+   "artifact_summary": "Nimbus Object Storage browser for bucket northstar-customer-data (eu-west-1 / support-attachments / 2026 / 02), captured 13 Feb 2026 08:00 UTC. It lists 8 objects, all Standard storage class and present: two delivery confirmations, two return labels, an invoice, a parcel damage photo and two customer export zips. The detail panel shows delivery_confirmation_19.pdf (v3, uploaded by support-service, modified 12 Feb 2026 18:42 UTC). No personal identifiers are visible.",
+   "records": [
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-02-13T08:00:00Z",
+     "record_type": "SUPPORT_ATTACHMENT",
+     "references": [],
+     "resource_id": "delivery_confirmation_19.pdf",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-02-13T08:00:00Z",
+     "record_type": "SUPPORT_ATTACHMENT",
+     "references": [],
+     "resource_id": "delivery_confirmation_20.pdf",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-02-13T08:00:00Z",
+     "record_type": "SUPPORT_ATTACHMENT",
+     "references": [],
+     "resource_id": "return_label_4821.pdf",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-02-13T08:00:00Z",
+     "record_type": "SUPPORT_ATTACHMENT",
+     "references": [],
+     "resource_id": "return_label_4876.pdf",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-02-13T08:00:00Z",
+     "record_type": "SUPPORT_ATTACHMENT",
+     "references": [
+      "NS-10493"
+     ],
+     "resource_id": "invoice_NS-10493.pdf",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-02-13T08:00:00Z",
+     "record_type": "SUPPORT_ATTACHMENT",
+     "references": [],
+     "resource_id": "parcel_damage_7713.jpg",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-02-13T08:00:00Z",
+     "record_type": "USER_EXPORT",
+     "references": [],
+     "resource_id": "customer_export_2026-02-10.zip",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-02-13T08:00:00Z",
+     "record_type": "USER_EXPORT",
+     "references": [],
+     "resource_id": "customer_export_2026-02-12.zip",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 4439,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1417,
+   "purpose": "vision:evidence_46",
+   "seconds": 11.7
+  }
+ },
+ "vision:evidence_55:bf941142493bc23e14e64256": {
+  "result": {
+   "artifact_summary": "Signed compliance journal extract CJX-20260905-0630 (Northstar Shop Compliance Journal, Internal Restricted) issued 2026-09-05 06:30 UTC. It shows one security audit record, audit_record_003, for subject user_03: an account closure recorded by the automated account workflow on 2026-08-25 04:03 UTC and retained until 2027-08-25 04:03 UTC. The record sits in journal partition 2026-Q3 in compliance-ledger storage, and its integrity seal is shown as valid.",
+   "records": [
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [
+      "user_03"
+     ],
+     "observed_at": "2026-09-05T06:30:00Z",
+     "record_type": "SECURITY_AUDIT_LOG",
+     "references": [
+      "CJX-20260905-0630"
+     ],
+     "resource_id": "audit_record_003",
+     "restore_allowed": null,
+     "retained_until": "2027-08-25T04:03:00Z",
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3865,
+   "model": "claude-opus-5-5",
+   "output_tokens": 344,
+   "purpose": "vision:evidence_55",
+   "seconds": 4.78
+  }
+ },
+ "vision:evidence_58:d693b58bd19c51550a837ad8": {
+  "result": {
+   "artifact_summary": "Support platform PDF attachment (evidence_58) for a delivery address correction request, support reference CS-4827 / support_001, received 18 Jun 2026. It shows Priya Raman's name, email, phone and order ORD-20264827. Page 2 lists the attachment file delivery_address_correction.pdf (312 KB, ticket CS-4827, region ap-south) as captured on 12 Sep 2026 07:30 UTC.",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Priya Raman",
+      "priya.raman@gmail.com",
+      "+91 98765 73142"
+     ],
+     "observed_at": "2026-09-12T07:30:00Z",
+     "record_type": "SUPPORT_MESSAGE",
+     "references": [
+      "CS-4827",
+      "ORD-20264827"
+     ],
+     "resource_id": "support_001",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    },
+    {
+     "direct_identifiers_visible": false,
+     "enabled": null,
+     "identifiers": [],
+     "observed_at": "2026-09-12T07:30:00Z",
+     "record_type": "SUPPORT_ATTACHMENT",
+     "references": [
+      "CS-4827",
+      "support_001"
+     ],
+     "resource_id": "delivery_address_correction.pdf",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 5627,
+   "model": "claude-opus-5-5",
+   "output_tokens": 1003,
+   "purpose": "vision:evidence_58",
+   "seconds": 9.92
+  }
+ },
+ "vision:evidence_60:a60c99f426e215c908eac6e8": {
+  "result": {
+   "artifact_summary": "Northstar Shop Audience Operations admin console showing a live marketing profile marketing_001 for Soo-jin Park (sj.park@naver.com, +82 10-5837-9451), market South Korea, email opt-in Yes, SMS opt-in No, last refreshed 15 Sep 2026 23:40 UTC, with audience membership in Returning customers — East Asia and recent campaign activity.",
+   "records": [
+    {
+     "direct_identifiers_visible": true,
+     "enabled": null,
+     "identifiers": [
+      "Soo-jin Park",
+      "sj.park@naver.com",
+      "+82 10-5837-9451"
+     ],
+     "observed_at": "2026-09-15T23:40:00Z",
+     "record_type": "MARKETING_PROFILE",
+     "references": [],
+     "resource_id": "marketing_001",
+     "restore_allowed": null,
+     "retained_until": null,
+     "state": "PRESENT"
+    }
+   ]
+  },
+  "usage": {
+   "cache_read_input_tokens": 0,
+   "input_tokens": 3490,
+   "model": "claude-opus-5-5",
+   "output_tokens": 296,
+   "purpose": "vision:evidence_60",
+   "seconds": 4.01
+  }
+ }
+}

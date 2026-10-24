@@ -121,6 +121,7 @@ class Auditor:
                 self.source_of[o["rid"]] = o["source_rid"]
 
         self.anon_assign = {}  # case_id -> {rid}
+        self.windows = defaultdict(list)  # user_id -> [(requested_at, audit_at, case_id)]
         self.queue_key = lambda cid: case_num(cid)
 
     # ------------------------------------------------------------------
@@ -144,6 +145,9 @@ class Auditor:
         policy actions (already-anonymised analytics etc.) only to requests that are
         otherwise complete: those actions are emitted by the workflow's success path, so a
         request still showing failures cannot own them."""
+        self.windows = defaultdict(list)
+        for req, uid in cases:
+            self.windows[uid].append((req["requested_at"], req["audit_at"], req["case_id"]))
         self._assign(cases, lambda sysid: sysid == "account_service")
         done = [(req, uid) for req, uid in cases if self.audit(req, uid)[0] == "COMPLETE"]
         self._assign(done, lambda sysid: sysid != "account_service")
@@ -313,6 +317,17 @@ class Auditor:
             for r in account_rids:
                 if current and r not in current:
                     linked.pop(r)
+        # A record whose whole history sits inside an *earlier* deletion request of the same
+        # person (and nothing since) was handled by that request, not this one.
+        earlier = [(lo, hi) for lo, hi, cid in self.windows.get(uid, []) if hi < req["requested_at"]]
+        if earlier:
+            for rid in list(linked):
+                if SYSTEM_CATEGORY.get(system_for(rid)) in ("SECURITY_AUDIT_LOG", "LEGAL_HOLD_RECORD"):
+                    continue
+                times = [o["t"] for o in self.by_rid.get(rid, [])] + [a["event_time"] for a in self.act_by_rid.get(rid, [])]
+                if times and max(times) < req["requested_at"] and \
+                        any(lo <= t <= hi for t in times for lo, hi in earlier):
+                    linked.pop(rid)
         future_retained = []
         for rid in sorted(linked):
             sysid = system_for(rid)

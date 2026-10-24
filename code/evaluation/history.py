@@ -28,4 +28,10 @@ HISTORY = [
      "change": "Fixed the pipe-log parser; service exports and snapshot bundles now count as coverage for "
                "absence-by-omission. 0 contract violations; 8 more evaluation cases gained real findings.",
      "f1": "96.3%", "seq": "78.1%"},
+    {"failure": "First live Claude run: intent model read 'please verify / audit my deletion' follow-ups and "
+                "'close account + stop integrations' as non-deletion (6 sample cases -> NOT_APPLICABLE); vision "
+                "surfaced records from the same person's *earlier* deletion request.",
+     "change": "Intent prompt now states that verification/follow-up of one's own deletion authorises the audit; "
+               "records whose whole history lies inside an earlier request's window are left to that request.",
+     "f1": "97.7%", "seq": "81.3%"},
 ]
