@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+code/evaluation/run_trace.json
+code/cache/*.tmp
+code.zip
+ghost-data-audit-backup.zip
+*.bundle
+ghost-data-audit-full.zip
